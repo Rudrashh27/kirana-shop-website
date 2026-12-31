@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kirana Shop Emblem">
+  <rect width="64" height="64" rx="14" fill="#184D33"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#E59A23" stroke-width="2.5"/>
+  <!-- Storefront awning -->
+  <path d="M12 22 L52 22 L55 30 C52 33 48 33 45 30 C42 33 38 33 35 30 C32 33 28 33 25 30 C22 33 18 33 15 30 C12 33 9 33 9 30 Z" fill="#E59A23"/>
+  <!-- Grain sack & jar -->
+  <path d="M18 34 L34 34 L36 50 L16 50 Z" rx="4" fill="#FBF7EE"/>
+  <path d="M22 31 L30 31 L29 34 L23 34 Z" fill="#F5B841"/>
+  <rect x="21" y="39" width="10" height="6" rx="1.5" fill="#184D33"/>
+  <rect x="39" y="35" width="10" height="15" rx="2" fill="#FBF7EE"/>
+  <rect x="40" y="32" width="8" height="3" rx="1" fill="#C9332B"/>
+  <circle cx="44" cy="42" r="2.5" fill="#E59A23"/>
+</svg>
